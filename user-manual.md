@@ -287,4 +287,4 @@ No. A password is used once to obtain an API token, then discarded; only the tok
 
 ---
 
-*For developer setup, build instructions, and architecture, see [`DEVELOPMENT.md`](DEVELOPMENT.md). For an overview and install links, see the [`README`](../README.md).*
+*For developer setup, build instructions, and architecture, see [`DEVELOPMENT`](https://github.com/MosheRW/baby-buddy-mobile-dashboard/wiki/development). For an overview and install links, see the [`Home`](https://github.com/MosheRW/baby-buddy-mobile-dashboard/wiki).*
