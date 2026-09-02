@@ -2,7 +2,7 @@
 
 Welcome. This guide walks through the app the way you'll actually use it, day to day: getting it installed, signing in, logging each kind of entry, running timers, reading your children's cards, setting up reminders, managing more than one child, and making it look the way you like. You don't need any technical background — if you can tap a button, you can use everything here.
 
-If you just want to get going, the [README](../README.md#getting-started-in-5-steps) has a five-step start. This manual is the complete reference for when you want the details.
+If you just want to get going, the [README](https://github.com/MosheRW/baby-buddy-mobile-dashboard/wiki#getting-started-in-5-steps) has a five-step start. This manual is the complete reference for when you want the details.
 
 > Exact wording and colours may vary slightly between app versions and between the two languages (English / Hebrew). The screenshots below use the app's built‑in **demo data** (fictional children "Emma" and "Noah"), so what you see on your own device will show your family's names.
 
