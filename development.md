@@ -130,4 +130,4 @@ design_handoff_react_native_app/  Original high-fidelity design source
 
 ## License
 
-GNU GPL v3.0 — see [`../LICENSE`](../LICENSE).
+GNU GPL v3.0 — see [`LICENSE`](https://github.com/MosheRW/baby-buddy-mobile-dashboard/blob/main/LICENSE).
